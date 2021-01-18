@@ -20,6 +20,7 @@ The charging laser is absolutely deadly when fired.
 Shape: circle<br>
 Color: magenta<br>
 Damage: 100 (explosive)
+Rate: TBD
 Range: TBD
 
 The stabilized plasma ball can be controlled a little in flight and destabilizes explosively in the event of a collision. 
